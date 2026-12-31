@@ -11,7 +11,7 @@ try{
 		$cityID = trim($_POST['city'] ?? '');
 		if($hotelName == '' || mb_strlen($hotelName<2)){
 			$error = 'Hotel Name must be between greater than 2';
-		}else if($price == '' || !is_numeric($price) || $price<0){
+		}else if($price == '' || !is_numeric($price) || $price<=0){
 			$error = 'Price must be numeric and greater than 0';
 		}else if($cityID == '' || !is_numeric($cityID) || $cityID<=0 || $cityID>5){
 			$error = 'City Id must be from 1 to 5 and numeric';
