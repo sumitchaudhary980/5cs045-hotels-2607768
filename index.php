@@ -53,7 +53,7 @@ catch(PDOException $e){
   <input type="number" id="price" name="price" value="<?= htmlspecialchars($price) ?>"><br>
    <label for="city">City ID:</label><br>
   <input type="number" id="city" name="city" value="<?= htmlspecialchars($cityID) ?>"><br><br>
-  <input type="submit" value="Submit">
+  <input type="submit" value="Add Hotel">
 </form>  <br> <br>
 
 
